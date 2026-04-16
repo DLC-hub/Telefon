@@ -7,6 +7,7 @@ iewModel (MainViewModel) с командами добавления и удал�
 
 Использовать ObservableCollection для хранения списка контактов с автоматическим обновлением UI.
 ![Uploading image.png…]()
+
 public MainViewModel()
 {
     Contacts = new ObservableCollection<Contact>();
@@ -18,6 +19,7 @@ public MainViewModel()
 Реализация валидации данных: имя контакта не должно быть пустым, номер телефона должен соответствовать формату (например, +7XXXXXXXXXX или без кода страны).
 ![Uploading image.png…]()
   private void AddContact(object parameter = null)
+  
   {
       var newContact = new Contact
       {
@@ -32,6 +34,7 @@ public MainViewModel()
 Отображать список контактов в элементе DataGrid или ListView с возможностью выбора контакта для удаления.
 ![Uploading image.png…]()
 ![Uploading image.png…]()
+
  private void AddContact(object parameter = null)
  {
      var newContact = new Contact
@@ -56,6 +59,7 @@ public MainViewModel()
 
 Обеспечить привязку данных (Data Binding) между XAML-разметкой и свойствами ViewModel.
 ![Uploading image.png…]()
+
 <DataGrid Grid.Row="1" ItemsSource="{Binding Contacts}"
           SelectedItem="{Binding SelectedContact}"
           AutoGenerateColumns="False" Margin="0,0,0,10">
